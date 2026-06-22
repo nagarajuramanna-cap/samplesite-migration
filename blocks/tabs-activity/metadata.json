@@ -1,0 +1,37 @@
+{
+  "variantName": "tabs-activity",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2026-06-22T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-adventures.com/",
+    "originPage": "WKND Adventures homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "feature",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "tab label | tab panel (each panel contains a 3-column card grid)",
+    "buttonCount": 0,
+    "imageCount": 9
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "category/activity switchers with grouped content per tab",
+      "tabbed browsing of article or product collections"
+    ],
+    "notSuitableFor": [
+      "simple single-section content",
+      "FAQ-style collapsible content (use accordion)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-22T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "variantName": "ticker-strip",
+  "baseBlock": "ticker-strip",
+  "version": "1.0.0",
+  "created": "2026-06-22T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-adventures.com/",
+    "originPage": "WKND Adventures homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "decorative-ticker",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "one keyword label per row; rendered as a scrolling dot-separated marquee",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "horizontally scrolling keyword / tag strips",
+      "decorative animated marquees of short labels"
+    ],
+    "notSuitableFor": [
+      "long-form content",
+      "interactive or linked navigation"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-22T00:00:00.000Z"
+  },
+  "note": "Custom block authored from scratch; no Block Collection vanilla source exists for this pattern."
+}

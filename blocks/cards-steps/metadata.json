@@ -1,0 +1,37 @@
+{
+  "variantName": "cards-steps",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-06-22T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-adventures.com/",
+    "originPage": "WKND Adventures homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "secondary",
+    "density": "spacious",
+    "purpose": "process-steps",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "text-only cards (number + heading + paragraph) in a grid",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "numbered process or 'how it works' steps",
+      "text-only feature/value cards without images"
+    ],
+    "notSuitableFor": [
+      "image-led product or article cards (use cards with images)",
+      "single highlighted item"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-22T00:00:00.000Z"
+  }
+}

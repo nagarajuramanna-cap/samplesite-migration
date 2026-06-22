@@ -1,0 +1,40 @@
+.ticker-strip {
+  overflow: hidden;
+  width: 100%;
+  padding: 16px 0;
+  white-space: nowrap;
+}
+
+.ticker-strip .ticker-strip-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5ch;
+  will-change: transform;
+  animation: ticker-strip-scroll 40s linear infinite;
+}
+
+.ticker-strip .ticker-strip-label {
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ticker-strip .ticker-strip-sep {
+  opacity: 0.5;
+}
+
+@keyframes ticker-strip-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-strip .ticker-strip-track {
+    animation: none;
+  }
+}

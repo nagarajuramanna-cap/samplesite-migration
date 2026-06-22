@@ -1,0 +1,11 @@
+{
+  "sites": {
+    "samplesite-migration": {
+      "previewOrg": "nagarajuramanna-cap",
+      "previewSite": "samplesite-migration",
+      "contentHostUrl": "https://content.da.live/nagarajuramanna-cap/samplesite-migration/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  },
+  "type": "da"
+}
